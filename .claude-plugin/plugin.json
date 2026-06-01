@@ -1,0 +1,21 @@
+{
+  "name": "turbovec-search",
+  "displayName": "TurboVec Hybrid Search",
+  "description": "Local hybrid search (BM25 + vector) for codebases and wikis. Semantic discovery without replacing your LSP.",
+  "version": "0.1.0",
+  "author": {
+    "name": "xiuchengquek",
+    "email": "quekxiucheng@gmail.com"
+  },
+  "repository": "https://github.com/xiuchengquek/turbovec-claude-plugin",
+  "license": "MIT",
+  "keywords": ["search", "hybrid", "bm25", "vector", "codebase", "wiki", "local"],
+  "defaultEnabled": true,
+  "skills": "skills",
+  "mcpServers": {
+    "turbovec-search": {
+      "command": "uvx",
+      "args": ["--from", "${CLAUDE_PLUGIN_ROOT}", "turbovec-mcp"]
+    }
+  }
+}
